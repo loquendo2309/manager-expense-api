@@ -1,3 +1,4 @@
+import "dotenv/config";
 import app from './app.js';
 import { connectMongo } from './infrastructure/database/mongo/connection.js';
 import { connectMysql } from './infrastructure/database/mysql/connection.js';
